@@ -1,0 +1,15 @@
+{
+  "title": "Ключевые анонсы",
+  "shortDescription": "",
+  "metaDescription": "Ключевые анонсы",
+  "sectionTitle": "Ключевые анонсы",
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "weight": 2,
+  "uuid": "665ee1a9-752d-4e4c-96ce-14e7aba85db0",
+  "createdAt": "2024-08-12T09:09:32.000Z",
+  "updatedAt": "2024-08-12T09:09:32.000Z"
+}

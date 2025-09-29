@@ -1,0 +1,15 @@
+{
+  "title": "Информация о релизе",
+  "shortDescription": "",
+  "metaDescription": "Информация о релизе",
+  "sectionTitle": "Информация о релизе",
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "weight": 1,
+  "uuid": "355b6d3a-1c9b-44bd-a5ad-293803098d93",
+  "createdAt": "2024-08-12T09:09:32.000Z",
+  "updatedAt": "2024-08-12T09:09:32.000Z"
+}
