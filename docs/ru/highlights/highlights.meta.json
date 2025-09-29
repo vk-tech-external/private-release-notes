@@ -1,0 +1,13 @@
+{
+  "title": "Ключевые анонсы",
+  "shortDescription": "",
+  "metaDescription": "Ключевые анонсы",
+  "sectionTitle": "Ключевые анонсы",
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "weight": 2,
+  "uuid": ""
+}
