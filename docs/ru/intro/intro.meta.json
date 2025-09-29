@@ -1,0 +1,13 @@
+{
+  "title": "Информация о релизе",
+  "shortDescription": "",
+  "metaDescription": "Информация о релизе",
+  "sectionTitle": "Информация о релизе",
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "weight": 1,
+  "uuid": ""
+}
